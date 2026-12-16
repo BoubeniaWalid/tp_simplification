@@ -28,6 +28,8 @@ add_subdirectory(${DEPS_DIR}/polyscope)
 # Application
 add_executable(tp
         src/main.cpp
+        src/vertex_clustering.cpp
+        src/edge_collapse.cpp
 )
 
 target_include_directories(tp PRIVATE
